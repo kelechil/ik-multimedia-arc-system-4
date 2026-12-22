@@ -62,3 +62,4 @@ Measure with the mic clamped on a stand and the same position every time, then s
 Arc System 4 is software by IK Multimedia. Measurement microphone models, Windows audio driver behavior and version differences are covered by IK Multimedia's own documentation. This page is a written interview and is not affiliated with or endorsed by IK Multimedia.
 
 <!-- m:3e353a338e -->
+
